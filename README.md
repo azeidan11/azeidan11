@@ -1,8 +1,7 @@
 # Hi 👋 I'm Adam Zeidan
 
 # 💫 About Me
-I’m a second-year Computer Science student at Saddleback College with strong enthusiasm for coding, diving into machine learning, and building reliable software solutions.  
-Passionate about creating AI-driven applications, full-stack development, and developing automation tools that solve real-world problems.
+CS @ UC Berkeley. Building a stealth startup with 200k users.
 
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adam-zeidan) 
